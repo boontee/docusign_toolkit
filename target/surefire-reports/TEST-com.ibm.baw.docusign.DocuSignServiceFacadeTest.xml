@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.007" tests="25" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="gopherProxySet" value="false"/>
+    <property name="awt.toolkit" value="sun.lwawt.macosx.LWCToolkit"/>
+    <property name="jdk.extensions.version" value="8.0.492.0"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value=""/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/tanbt/Desktop/docusign_service/target/test-classes:/Users/tanbt/Desktop/docusign_service/target/classes:/Users/tanbt/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/tanbt/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse OpenJ9"/>
+    <property name="com.ibm.zero.version" value="2"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="com.ibm.vm.bitmode" value="64"/>
+    <property name="com.ibm.oti.vm.library.version" value="29"/>
+    <property name="java.vendor.url" value="https://www.ibm.com/semeru-runtimes"/>
+    <property name="user.timezone" value=""/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/default:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib"/>
+    <property name="sun.java.command" value="/Users/tanbt/Desktop/docusign_service/target/surefire/surefirebooter-20260709223202474_3.jar /Users/tanbt/Desktop/docusign_service/target/surefire 2026-07-09T22-32-02_402-jvmRun1 surefire-20260709223202474_1tmp surefire_0-20260709223202474_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/tanbt/Desktop/docusign_service/target/test-classes:/Users/tanbt/Desktop/docusign_service/target/classes:/Users/tanbt/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/tanbt/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/tanbt"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre"/>
+    <property name="ibm.signalhandling.rs" value="false"/>
+    <property name="file.separator" value="/"/>
+    <property name="jdk.extensions.name" value="Extensions for OpenJDK for Eclipse OpenJ9"/>
+    <property name="basedir" value="/Users/tanbt/Desktop/docusign_service"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.compiler" value="j9jit29"/>
+    <property name="com.ibm.util.extralibs.properties" value=""/>
+    <property name="java.awt.graphicsenv" value="sun.awt.CGraphicsEnvironment"/>
+    <property name="com.ibm.oti.configuration" value="scar"/>
+    <property name="surefire.real.class.path" value="/Users/tanbt/Desktop/docusign_service/target/surefire/surefirebooter-20260709223202474_3.jar"/>
+    <property name="com.ibm.oti.shared.enabled" value="false"/>
+    <property name="sun.boot.class.path" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/default/jclSC180/vm.jar:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/se-service.jar:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/rt.jar:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/resources.jar:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/jsse.jar:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/charsets.jar:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/jce.jar"/>
+    <property name="com.ibm.oti.vm.bootstrap.library.path" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/default:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib"/>
+    <property name="com.ibm.cpu.endian" value="little"/>
+    <property name="java.fullversion" value="1.8.0_492-b09&#10;JRE 1.8.0 Mac OS X amd64-64-Bit Compressed References 20260428_1539 (JIT enabled, AOT enabled)&#10;OpenJ9   - c53b6b93f4&#10;OMR      - 6426f03fa&#10;JCL      - 0a800bff02 based on jdk8u492-b09"/>
+    <property name="java.runtime.version" value="1.8.0_492-b09"/>
+    <property name="user.name" value="tanbt"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.4"/>
+    <property name="java.endorsed.dirs" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/endorsed"/>
+    <property name="java.runtime.name" value="IBM Semeru Runtime Open Edition"/>
+    <property name="ibm.signalhandling.sigint" value="true"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Eclipse OpenJ9 VM"/>
+    <property name="ibm.signalhandling.sigchain" value="true"/>
+    <property name="localRepository" value="/Users/tanbt/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/ibmruntimes/Semeru-Runtimes/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/n1/kw8xlp5939lgztzfj01z8v5m0000gn/T/"/>
+    <property name="java.version" value="1.8.0_492"/>
+    <property name="com.ibm.system.agent.path" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib"/>
+    <property name="user.dir" value="/Users/tanbt/Desktop/docusign_service"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.lwawt.macosx.CPrinterJob"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="os.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/default:/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib:/usr/lib"/>
+    <property name="java.vendor" value="IBM Corporation"/>
+    <property name="java.vm.info" value="JRE 1.8.0 Mac OS X amd64-64-Bit Compressed References 20260428_1539 (JIT enabled, AOT enabled)&#10;OpenJ9   - c53b6b93f4&#10;OMR      - 6426f03fa&#10;JCL      - 0a800bff02 based on jdk8u492-b09"/>
+    <property name="java.vm.version" value="1.8.0_492-b09-openj9-0.59.0"/>
+    <property name="com.ibm.jcl.checkClassPath" value=""/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="ibm.system.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.ext.dirs" value="/Library/Java/JavaVirtualMachines/ibm-semeru-open-8.jdk/Contents/Home/jre/lib/ext"/>
+    <property name="java.class.version" value="52.0"/>
+  </properties>
+  <testcase name="sendEnvelope_blankDocumentBase64_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getEnvelopeStatus_blankEnvelopeId_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="sendEnvelopeResult_ok_factory_populatesAllFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getEnvelopeStatus_nullInputs_neverThrows" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authenticate_nullInputs_neverThrows" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authenticate_blankOAuthBasePath_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="envelopeStatusResult_ok_factory_populatesAllFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="errorResult_toStringDoesNotThrow" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authenticate_blankUserId_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authenticate_errorResult_hasEmptyTokenFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="sendEnvelope_blankFileName_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getSignedDocument_errorResult_hasEmptyDocumentFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="sendEnvelope_nullInputs_neverThrows" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authenticate_blankPrivateKey_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authResult_ok_factory_populatesAllFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="sendEnvelope_blankSignerEmail_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="sendEnvelope_blankAccessToken_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getEnvelopeStatus_errorResult_hasEmptyStatusFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getSignedDocument_blankEnvelopeId_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="signedDocumentResult_ok_factory_populatesAllFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="sendEnvelope_errorResult_hasEmptyEnvelopeFields" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getSignedDocument_nullInputs_neverThrows" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="authenticate_blankIntegrationKey_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getSignedDocument_blankBaseUri_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+  <testcase name="getEnvelopeStatus_blankAccessToken_returnsErrorResult" classname="com.ibm.baw.docusign.DocuSignServiceFacadeTest" time="0.0"/>
+</testsuite>
